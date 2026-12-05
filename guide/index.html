@@ -84,7 +84,7 @@ footer a{color:var(--pri-ink)}
       <p class="lead">打開 App 就開始收音，說一句話、按「結束」，日期、金額、摘要、付款方式就自動填好。</p>
       <div class="bubble">「今天刷國泰卡買手機一萬元」</div>
       <nav class="chips">
-        <a href="#tester">測試人員必看</a><a href="#add">語音記帳</a><a href="#query">查詢</a><a href="#card">信用卡沖銷</a><a href="#photo">拍帳單</a><a href="#manage">管理</a><a href="#group">家人共用・備份</a><a href="#faq">常見問題</a>
+        <a href="#tester">測試人員必看</a><a href="#opening">先記期初帳</a><a href="#add">語音記帳</a><a href="#query">查詢</a><a href="#card">信用卡沖銷</a><a href="#photo">拍帳單</a><a href="#manage">管理</a><a href="#group">家人共用・備份</a><a href="#faq">常見問題</a>
       </nav>
     </div>
     <div class="phone"><img src="img/add.jpg" alt="新增收支畫面:按我說話、收支日期、金額、摘要、確認存檔"></div>
@@ -102,6 +102,28 @@ footer a{color:var(--pri-ink)}
       <div class="card"><div class="n">3</div><h3>保留 14 天</h3><p>請不要解除安裝，也不要退出測試。不用每天記帳，偶爾打開用一下就很有幫助。</p></div>
     </div>
     <div class="note">遇到問題或有建議：<b>設定</b> → <b>🐞 問題回報</b>，或來信 yang6311@gmail.com。測試期間進階功能全部免費。</div>
+  </div>
+</section>
+
+<section class="band soft" id="opening">
+  <div class="wrap">
+    <div class="kicker">開始記帳前</div>
+    <h2>先輸入「期初」的帳</h2>
+    <p>開始用 App 之前，你本來就有銀行存款、手邊現金、幫別人代墊還沒收回的錢、還沒繳的卡費。先把這些記進來，之後的結餘和科目餘額才會準。</p>
+    <ol class="steps">
+      <li>App 內建收入科目「期初餘額」，摘要裡有「期初」兩個字就會自動歸到這個科目。如果在新版之前就改過科目、清單裡沒有它，請到 <b>管理 → 收入</b> 按 <b>＋ 新增科目</b> 自己建立，關鍵字填「期初」。</li>
+      <li>照下表把已經存在的帳逐項記進來。</li>
+      <li>記期初帳時，把 <b>收支日期</b> 改成開始記帳的前一天，例如上個月最後一天。這樣本月的收支統計不會被期初金額灌大。</li>
+      <li>存檔前確認收支別：存款是 <b>收</b>，代墊款是 <b>支</b>。沒有自動判斷對的話，手動點選。</li>
+    </ol>
+    <div class="tbl"><table>
+      <tr><th>已經存在的帳</th><th>怎麼記</th><th>說話範例</th></tr>
+      <tr><td>銀行存款、現金</td><td>收入，科目「期初餘額」，摘要寫是哪個帳戶</td><td class="say">期初銀行存款五萬</td></tr>
+      <tr><td>幫別人代墊的錢</td><td>支出，科目「代支費」，摘要寫是誰欠的</td><td class="say">期初代墊小明三千</td></tr>
+      <tr><td>還沒繳的卡費</td><td>每筆刷卡消費照常記，付款方式選那張卡；帳單上的多筆可以用「拍帳單」一次匯入。之後才能在「沖銷」頁核對</td><td class="say">刷玉山卡買外套兩千</td></tr>
+      <tr><td>每月固定收支</td><td>到「管理 → 固定」設定一次，之後每月自動記帳</td><td>房租、薪水、保險</td></tr>
+    </table></div>
+    <div class="note">想知道代墊的錢還有多少沒收回：在 <b>查詢</b> 頁的科目選「代支費」，看「期末餘額」。負數代表別人還欠你這麼多。</div>
   </div>
 </section>
 
@@ -146,7 +168,7 @@ footer a{color:var(--pri-ink)}
         <li>用最上方的 <b>◀ ▶</b> 切換月份。</li>
         <li>有加入家人群組的話，可以點 <b>全部成員 / 我 / 家人名字</b> 篩選。</li>
         <li>在 <b>摘要關鍵字</b> 輸入文字，或點 <b>科目</b> 選單篩選。</li>
-        <li>上面會顯示當月的收入、支出、結餘，以及還沒沖銷的信用卡金額。</li>
+        <li>上面依序顯示：<b>期初</b>（上個月底累計的結餘）、本月收入與支出、<b>本月結餘</b>、<b>期末餘額</b>（期初 ＋ 本月結餘），以及還沒沖銷的信用卡金額。選了成員、關鍵字或科目時，期初也會套用同樣的篩選。</li>
       </ol>
       <div class="icons">
         <div><b>▼ 科目小計</b><br>各科目合計多少</div>
